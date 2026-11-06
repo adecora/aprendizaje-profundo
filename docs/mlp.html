@@ -358,7 +358,7 @@ div.csl-indent {
     <div>
     <div class="quarto-title-meta-heading">Fecha de publicación</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">5 de noviembre de 2026</p>
+      <p class="date">6 de noviembre de 2026</p>
     </div>
   </div>
   
@@ -425,7 +425,7 @@ Tabla&nbsp;1: Conjunto de datos MNIST
 </figure>
 </div>
 <p>En la <a href="#fig-random-images" class="quarto-xref">Figura&nbsp;1</a>, se muestran 20 imágenes aleatorias del conjunto de entrenamiento con el que vamos a trabajar.</p>
-<div id="cell-fig-random-images" class="cell">
+<div id="cell-fig-random-images" class="cell" data-execution_count="5">
 <div class="cell-output cell-output-display">
 <div id="fig-random-images" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -440,7 +440,7 @@ Figura&nbsp;1: Muestras aleatorias de imágenes MNIST del conjunto de entrenamie
 </div>
 </div>
 <p>Algunos números tienen trazos muy similares, <a href="#fig-images-confusion" class="quarto-xref">Figura&nbsp;2</a>, se presupone que estos pueden ser los que generen más dificultad al modelo a la hora de clasificarlos.</p>
-<div id="cell-fig-images-confusion" class="cell">
+<div id="cell-fig-images-confusion" class="cell" data-execution_count="6">
 <div class="cell-output cell-output-display">
 <div id="fig-images-confusion" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -478,7 +478,7 @@ Figura&nbsp;2: Variabilidad de los dígitos manuscritos 1, 7 y 9
 <li><strong>Arquitectura piramidal (<a href="#tbl-3-hidden-layer-design-1" class="quarto-xref">Tabla&nbsp;2 (a)</a>):</strong> formada por tres capas ocultas de 32, 16 y 8 neuronas, respectivamente.</li>
 <li><strong>Arquitectura de anchura constante (<a href="#tbl-3-hidden-layer-design-2" class="quarto-xref">Tabla&nbsp;2 (b)</a>):</strong> formada por tres capas ocultas de 32 neuronas cada una.</li>
 </ul>
-<div class="cell" data-layout="[[48,-4,48]]">
+<div class="cell" data-layout="[[48,-4,48]]" data-execution_count="10">
 <div id="tbl-3-hidden-layer-design" class="quarto-layout-panel anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-3-hidden-layer-design-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -595,7 +595,7 @@ Tabla&nbsp;2: Arquitecturas propuestas para el modelo A
 <p>En la <a href="#fig-training-history-design-a" class="quarto-xref">Figura&nbsp;3</a> se observa la evolución de la pérdida y la precisión durante el entrenamiento de ambas arquitecturas.</p>
 <p>Las curvas presentan un comportamiento muy parecido, durante las primeras épocas, tanto la pérdida de entrenamiento como la de validación disminuyen rápidamente y la precisión aumenta a valores altos.</p>
 <p>Sin embargo, aproximadamente en la época 20 en ambos casos se observan indicios de overfitting en los dos modelos, mientras que la pérdida de entrenamiento continúa disminuyendo hasta aproximarse a cero, la pérdida de validación deja de mejorar.</p>
-<div id="cell-fig-training-history-design-a" class="cell">
+<div id="cell-fig-training-history-design-a" class="cell" data-execution_count="14">
 <div class="cell-output cell-output-display">
 <div id="fig-training-history-design-a" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -632,8 +632,8 @@ Tabla&nbsp;3: Comparación del rendimiento de las arquitecturas del modelo A
 </tr>
 <tr class="even">
 <td style="text-align: left;">accuracy</td>
-<td style="text-align: right;">0.9591</td>
-<td style="text-align: right;">0.9637</td>
+<td style="text-align: right;">95.91</td>
+<td style="text-align: right;">96.37</td>
 </tr>
 </tbody>
 </table>
@@ -649,7 +649,7 @@ Tabla&nbsp;3: Comparación del rendimiento de las arquitecturas del modelo A
 <li><strong>Arquitectura piramidal (<a href="#tbl-4-hidden-layer-design-1" class="quarto-xref">Tabla&nbsp;4 (a)</a>):</strong> formada por cuatro capas ocultas de 64, 32, 16 y 8 neuronas, respectivamente.</li>
 <li><strong>Arquitectura de anchura constante (<a href="#tbl-4-hidden-layer-design-2" class="quarto-xref">Tabla&nbsp;4 (b)</a>):</strong> formada por cuatro capas ocultas de 64 neuronas cada una.</li>
 </ul>
-<div class="cell" data-layout="[[48,-4,48]]">
+<div class="cell" data-layout="[[48,-4,48]]" data-execution_count="18">
 <div id="tbl-4-hidden-layer-design" class="quarto-layout-panel anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-4-hidden-layer-design-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -776,7 +776,7 @@ Tabla&nbsp;4: Arquitecturas propuestas para el modelo B
 <p>En la <a href="#fig-training-history-design-b" class="quarto-xref">Figura&nbsp;4</a> se observa la evolución de la pérdida y la precisión durante el entrenamiento de ambas arquitecturas.</p>
 <p>Las curvas presentan un comportamiento muy parecido durante las primeras épocas, tanto la pérdida de entrenamiento como la de validación disminuyen rápidamente y la precisión aumenta a valores altos.</p>
 <p>Sin embargo, aproximadamente a partir de la época 20 para ambas arquitecturas se aprecia overfitting, la pérdida en validación comienza a aumentar mientras que la de entrenamiento disminuye hasta aproximarse a cero.</p>
-<div id="cell-fig-training-history-design-b" class="cell" data-execution_count="24">
+<div id="cell-fig-training-history-design-b" class="cell" data-execution_count="22">
 <div class="cell-output cell-output-display">
 <div id="fig-training-history-design-b" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -813,8 +813,8 @@ Tabla&nbsp;5: Comparación del rendimiento de las arquitecturas del modelo B
 </tr>
 <tr class="even">
 <td style="text-align: left;">accuracy</td>
-<td style="text-align: right;">0.9613</td>
-<td style="text-align: right;">0.9703</td>
+<td style="text-align: right;">96.13</td>
+<td style="text-align: right;">97.03</td>
 </tr>
 </tbody>
 </table>
@@ -852,7 +852,7 @@ Nota
 <p>A partir de esta curva, se puede estimar una tasa de aprendizaje inicial utilizando diferentes criterios, como el punto de mayor pendiente negativa (Minimum Gradient), o la identificación de la región de descenso más prolongado (Valley) <span class="citation" data-cites="fastai chang2019"><a href="#ref-fastai" role="doc-biblioref">[2]</a>, <a href="#ref-chang2019" role="doc-biblioref">[4]</a></span>.</p>
 <p>Tras realizar la búsqueda de la tasa de aprendizaje para los modelos A y B, podemos observar las curvas de pérdida y las tasas de aprendizaje sugeridas en la <a href="#fig-learning-rate-finder" class="quarto-xref">Figura&nbsp;5</a>.</p>
 <p>En la <a href="#fig-learning-rate-finder" class="quarto-xref">Figura&nbsp;5</a>, se visualiza la evolución de la pérdida en función de la tasa de aprendizaje para los modelos A y B. Sobre la curva se marcan las tasas de aprendizaje sugeridas según la literatura <span class="citation" data-cites="chang2019"><a href="#ref-chang2019" role="doc-biblioref">[4]</a></span>.</p>
-<div id="cell-fig-learning-rate-finder" class="cell">
+<div id="cell-fig-learning-rate-finder" class="cell" data-execution_count="27">
 <div class="cell-output cell-output-display">
 <div id="fig-learning-rate-finder" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -870,8 +870,8 @@ Figura&nbsp;5: Curvas de pérdida en función de la tasa de aprendizaje para los
 <h2 data-number="3.1" class="anchored" data-anchor-id="conclusiones"><span class="header-section-number">3.1</span> Conclusiones</h2>
 <p>Los resultados de validación de la <a href="#tbl-final-validation-results" class="quarto-xref">Tabla&nbsp;6</a> muestran que los tres criterios de selección de tasa de aprendizaje obtienen precisiones similares.</p>
 <p>Para el modelo A, el criterio valley obtiene la mayor precisión, mientras que en el modelo B el mejor resultado corresponde a min_gradient. Estas diferencias son muy reducidas, lo que no nos permite establecer la superioridad de un criterio sobre los demás.</p>
-<div class="cell" data-execution_count="190">
-<div id="tbl-final-validation-results" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-execution_count="190">
+<div class="cell" data-execution_count="30">
+<div id="tbl-final-validation-results" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-execution_count="30">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-final-validation-results-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Tabla&nbsp;6: Precisión de la validación según el criterio de la tasa de aprendizaje
@@ -961,7 +961,7 @@ Tabla&nbsp;7: Pérdida y precisión de los modelos en el conjunto de prueba
 <h1 data-number="4"><span class="header-section-number">4</span> Resultados</h1>
 <p>En este último punto se presentan los resultados finales. Se trabajará con el modelo A para facilitar la visualización de las representaciones aprendidas en las capas ocultas.</p>
 <p>En la <a href="#fig-mlp-correct-predictions" class="quarto-xref">Figura&nbsp;6</a> se muestran ejemplos de algunas predicciones correctas realizadas por el modelo. En la mayoría de los casos seleccionados, la probabilidad asignada a la clase predicha es elevada.</p>
-<div id="cell-fig-mlp-correct-predictions" class="cell">
+<div id="cell-fig-mlp-correct-predictions" class="cell" data-execution_count="34">
 <div class="cell-output cell-output-display">
 <div id="fig-mlp-correct-predictions" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -976,7 +976,7 @@ Figura&nbsp;6: Predicciones correctas del modeloma
 </div>
 </div>
 <p>Mientras, en la <a href="#fig-mlp-incorrect-predictions" class="quarto-xref">Figura&nbsp;7</a> se presentan ejemplos de predicciones incorrectas. Algunas de la imágenes presentadas contienen trazos ambiguos que hacen difícil su interpretación incluso para una persona. Algunas de las predicciones muestran que la probabilidad entre la clase errónea predicha y la real está bastante ajustada, sin embargo, otras predicciones muestran una confianza muy elevada en el error.</p>
-<div id="cell-fig-mlp-incorrect-predictions" class="cell">
+<div id="cell-fig-mlp-incorrect-predictions" class="cell" data-execution_count="35">
 <div class="cell-output cell-output-display">
 <div id="fig-mlp-incorrect-predictions" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -993,8 +993,8 @@ Figura&nbsp;7: Predicciones incorrectas del modelo
 <p>Inicialmente se planteo que los dígitos 1, 7 y 9 podrían presentar dificultades de clasificación debido a la similitud de sus trazos.</p>
 <p>Finalmente en la <a href="#tbl-mlp-incorrect-predictions" class="quarto-xref">Tabla&nbsp;8</a>, se observa que los dígitos 8 y 9 acumulan el mayor porcentaje de clasificaciones erróneas, seguidas de los dígitos 5, 7. Sin embargo, el 1 es el que menos errores presenta.</p>
 <p>La matriz de confusión de la <a href="#fig-confusion-matrix-predictions" class="quarto-xref">Figura&nbsp;8</a>, permite detectar las clases entre las que se producen más errores. Destaca principalmente la confusión entre los dígitos 4 y 9 con 20 imágenes del número 9 clasificadas como 4.</p>
-<div class="cell" data-execution_count="175">
-<div id="tbl-mlp-incorrect-predictions" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-execution_count="175">
+<div class="cell" data-execution_count="36">
+<div id="tbl-mlp-incorrect-predictions" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-execution_count="36">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-mlp-incorrect-predictions-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Tabla&nbsp;8: Predicciones incorrectas por clase
@@ -1078,7 +1078,7 @@ Tabla&nbsp;8: Predicciones incorrectas por clase
 </figure>
 </div>
 </div>
-<div id="cell-fig-confusion-matrix-predictions" class="cell" data-execution_count="214">
+<div id="cell-fig-confusion-matrix-predictions" class="cell" data-execution_count="37">
 <div class="cell-output cell-output-display">
 <div id="fig-confusion-matrix-predictions" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1093,7 +1093,7 @@ Figura&nbsp;8: Matriz de confusión de las predicciones del modelo
 </div>
 </div>
 <p>En <a href="#fig-hidden-layer-representation" class="quarto-xref">Figura&nbsp;9</a> se representan los pesos aprendidos por las 32 neuronas de la primera capa oculta, reorganizados como una matriz de 28x28 píxeles para facilitar su interpretación visual.</p>
-<div id="cell-fig-hidden-layer-representation" class="cell">
+<div id="cell-fig-hidden-layer-representation" class="cell" data-execution_count="38">
 <div class="cell-output cell-output-display">
 <div id="fig-hidden-layer-representation" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
