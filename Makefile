@@ -36,3 +36,14 @@ check:
 .PHONY: clean
 clean:
 	rm -rf httdocs .quarto _freeze
+
+.PHONY: entrega
+entrega:
+	rm -f Alejandro_de_Cora.zip
+	find . -type f \
+		\( -not -path "*/\.*" -o -path "*/.vscode*" \) \
+		-not -path "*/__pycache__/*" \
+		-not -path "*/docs/*" \
+		-not -name "*.zip" \
+		| zip -r Alejandro_de_Cora.zip -@
+	@echo "Entrega zip creada: Alejandro_de_Cora.zip"

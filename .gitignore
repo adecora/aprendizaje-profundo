@@ -17,3 +17,6 @@ _freeze/
 
 # Checkpoints de los modelos de keras
 results/
+
+# Entregable
+*.zip
